@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lembrança de Aniversário 💖</title>
+
+<style>
+body {
+    margin: 0;
+    background: linear-gradient(#f8c1d9, #e6ecf5);
+    font-family: Verdana, Arial, sans-serif;
+    color: #333;
+}
+
+.card {
+    max-width: 360px;
+    margin: 20px auto;
+    background: #fff;
+    border: 2px solid #c9d7f1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.topo {
+    background: #f06292;
+    color: #fff;
+    text-align: center;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.perfil {
+    text-align: center;
+    padding: 15px;
+    background: #f5f7fb;
+}
+
+.perfil img {
+    width: 110px;
+    height: 110px;
+    border: 2px solid #c9d7f1;
+    border-radius: 6px;
+    object-fit: cover;
+    background: #fff;
+}
+
+.perfil h2 {
+    margin: 10px 0 0;
+    color: #3b5998;
+}
+
+.caixa {
+    border-top: 1px solid #c9d7f1;
+    padding: 12px;
+}
+
+.caixa h3 {
+    margin: 0 0 8px;
+    color: #3b5998;
+    font-size: 14px;
+}
+
+.mensagem {
+    background: #f9f9f9;
+    border: 1px dashed #c9d7f1;
+    padding: 10px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.assinatura {
+    margin-top: 8px;
+    font-weight: bold;
+    color: #f06292;
+}
+
+.rodape {
+    text-align: center;
+    font-size: 10px;
+    color: #777;
+    padding: 10px;
+    background: #f5f7fb;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="musicaPerfil" loop>
+    <source src="audio.mpeg" type="audio/mpeg">
+</audio>
+
+
+<div class="card">
+
+    <div class="topo">
+        🎂 Obrigada pela Presença 🎂
+    </div>
+
+    <div class="perfil">
+        <img src="lembranca.jpeg" alt="Foto da aniversariante">
+        <h2>Rebecca Almeida</h2>
+    </div>
+
+    <div class="caixa">
+        <h3 style="display:flex; align-items:center; gap:8px;">
+    💖 Queridos amigos
+    <button onclick="toggleMusica()" 
+            style="
+                background:#f06292;
+                color:#fff;
+                border:none;
+                border-radius:50%;
+                width:26px;
+                height:26px;
+                cursor:pointer;
+                font-size:12px;
+            "
+            id="btnPlay">
+        ▶
+    </button>
+</h3>
+
+        <div class="mensagem">
+            Quero agradecer de coração a todos que estiveram presentes
+            na minha festa de aniversário 💐✨  
+            Cada sorriso, abraço e momento compartilhado tornaram
+            esse dia ainda mais especial e inesquecível.
+            <br><br>
+            Obrigada pelo carinho, pela amizade e por fazerem
+            parte da minha história! 💕🎉
+            <div class="assinatura">
+                Com carinho,<br>
+                Rebecca Almeida 💖
+            </div>
+        </div>
+    </div>
+
+    <div class="rodape">
+        Lembrança da Festa • Anos 2000 💿✨
+    </div>
+
+</div>
+<script>
+function toggleMusica() {
+    const musica = document.getElementById("musicaPerfil");
+    const botao = document.getElementById("btnPlay");
+
+    if (musica.paused) {
+        musica.play();
+        botao.innerHTML = "❚❚";
+    } else {
+        musica.pause();
+        botao.innerHTML = "▶";
+    }
+}
+</script>
+
+</body>
+</html>
